@@ -1,0 +1,23 @@
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.bin
+*.eep
+*.lst
+*.map
+
+# Arduino IDE temp files
+*.tmp
+*.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Compile cache
+.cache/
